@@ -1,0 +1,28 @@
+*{
+margin: 45px;
+padding-right: 300px;
+}
+#outer{
+    width: 400px;
+    height: 400px;
+    background: url(https://marketplace.canva.com/EAFPTW9EgAg/2/0/1600w/canva-purple-illustration-anime-desktop-wallpaper-j9pYzdyAJl0.jpg) no-repeat ;
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#inner{
+   margin-left: 380px;
+    width: 250px;
+    height: 250px;
+    background: rgba(255, 255, 255, 0.226);
+    border-radius: 10px;
+    backdrop-filter: blur(3px);
+    align-items: center;
+}
+h1{
+   margin-left:250px ;
+    color: white;
+    text-align: center;
+}   
